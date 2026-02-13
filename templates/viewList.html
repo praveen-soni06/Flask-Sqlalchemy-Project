@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>View User</title>
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            text-align: center;
+        }
+
+        h2{
+            margin-top: 30px;
+        }
+
+        table{
+            margin: 30px auto;
+            border-collapse: collapse;
+            width: 70%;
+            background: white;
+        }
+
+        th, td{
+            border: 1px solid black;
+            padding: 12px;
+        }
+
+        th{
+            background: lightgray;
+        }
+    </style>
+</head>
+<body>
+<h2>Users List</h2>
+
+<table>
+    <tr>
+        <th>ID</th>
+        <th>First Name</th>
+        <th>Last Name</th>
+        <th>Role</th>
+        <th>Email</th>
+    </tr>
+
+    {% for user in user_list %}
+    <tr>
+        <td>{{ user.id }}</td>
+        <td>{{ user.f_name }}</td>
+        <td>{{ user.s_name }}</td>
+        <td>{{ user.role }}</td>
+        <td>{{user.email}}</td>
+    </tr>
+    {% endfor %}
+</table>
+</body>
+</html>
